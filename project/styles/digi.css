@@ -1,0 +1,30 @@
+  @media (max-width: 640px) {
+            .hero {
+                padding-bottom: 2.5rem;
+            }
+
+            .hero-copy {
+                padding-top: 2rem;
+            }
+
+            .card-grid,
+            .swatches,
+            .wireframes {
+                grid-template-columns: 1fr;
+            }
+
+            .swatches {
+                grid-template-columns: 1fr;
+            }
+
+            .swatch {
+                display: grid;
+                grid-template-columns: 4rem 1fr;
+                align-items: center;
+            }
+
+            .swatch-color {
+                height: 100%;
+                min-height: 3.7rem;
+            }
+        }
