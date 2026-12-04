@@ -16,7 +16,7 @@ nav li {
     justify-content: center;/*horizontally centers elements*/
 }
 
-.frt li a{
+nav .frt li a{
     text-decoration: none;
     flex: 1 1 100%;/* evenly spaces elements in flex*/
     padding: 0.4rem;
