@@ -129,3 +129,14 @@ figure {
 #menu.show::before{
     content: "X";
 }
+
+.we-grid {
+    gap: 2rem;
+}
+
+.we-grid img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+}

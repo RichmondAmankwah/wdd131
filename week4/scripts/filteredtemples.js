@@ -96,41 +96,74 @@ const temples = [
   }
   ];
 
-  createTempleCard();
+const templeAlbum = document.querySelector(".we-grid");
 
-  const oldTemples - document.querySelector("#old");
+function displayTemples(temples) {
+  templeAlbum.innerHTML = "";
 
-  oldTemplesLink.addEventListener("click",() -> {
-    createTempleCard(temples.filter(temple -> !temple.dedication.includes("8")));
-  });
+  for (let i = 0; i < temples.length; i++) {
+    let temple = temples[i];
+    let card = document.createElement("section");
+    let name = document.createElement("h2");
+    let location = document.createElement("p");
+    let dedication = document.createElement("p");
+    let area = document.createElement("p");
+    let image = document.createElement("img");
 
-  function createTempleCard(filteredTemples) {
-    document.querySelector{".we-grid"}.innerHTML -"";
-    filteredTemples.forEach(temple -> {
-      let card - document.createElement("section");
-      let name - document.createElement("h3");
-      let location - document.createElement("p");
-      let dedication - document.createElement("p");
-      let area - document.createElement("p");
-      let img - document.createElement("img");
+    name.textContent = temple.templeName;
+    location.textContent = "Location: " + temple.location;
+    dedication.textContent = "Dedicated: " + temple.dedicated;
+    area.textContent = "Size: " + temple.area + " sq ft";
+    image.setAttribute("src", temple.imageUrl);
+    image.setAttribute("alt", temple.templeName + " Temple");
+    image.setAttribute("loading", "lazy");
 
-      name.textContent - temple.templeName;
-      location.innerHTML - '<span class-"label">location:</span> ${temple.location}';
-      dedication.innerHTML - '<span class-"label">Dedicated:</span> ${temple.dedicated}';
-      area.innerHTML - '<span class-"label">Size:</span> ${temple.area} sq ft';
-      img.setAttribute("src",temple.imageUrl);
-      img.setAttribute("alt",'${temple.templeName} Temple');
-      img.setAttribute("loading","lazy");
-
-      card.appendChild(name);
-      card.appendChild(location);
-      card.appendChild(dedication);
-      card.appendChild(area);
-      card.appendChild(img);
-
-      document.querySelector(".we-grid").appendChild(card)
-
-
-    });
-
+    card.appendChild(name);
+    card.appendChild(location);
+    card.appendChild(dedication);
+    card.appendChild(area);
+    card.appendChild(image);
+    templeAlbum.appendChild(card);
   }
+}
+
+function filterTemples(filter) {
+  let filteredTemples = [];
+
+  for (let i = 0; i < temples.length; i++) {
+    let temple = temples[i];
+    let year = Number(temple.dedicated.substring(0, 4));
+
+    if (filter === "old" && year < 1900) {
+      filteredTemples.push(temple);
+    } else if (filter === "new" && year > 2000) {
+      filteredTemples.push(temple);
+    } else if (filter === "large" && temple.area > 90000) {
+      filteredTemples.push(temple);
+    } else if (filter === "small" && temple.area < 10000) {
+      filteredTemples.push(temple);
+    }
+  }
+
+  return filteredTemples;
+}
+
+let navigationLinks = document.querySelectorAll(".frt a");
+
+for (let i = 0; i < navigationLinks.length; i++) {
+  navigationLinks[i].addEventListener("click", function (event) {
+    event.preventDefault();
+    let filter = navigationLinks[i].textContent.trim().toLowerCase();
+
+    if (filter === "home") {
+      displayTemples(temples);
+    } else {
+      displayTemples(filterTemples(filter));
+    }
+
+    mainnav.classList.remove("show");
+    hambutton.classList.remove("show");
+  });
+}
+
+displayTemples(temples);
