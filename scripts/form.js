@@ -1,9 +1,29 @@
-const basket = [
-  { id: "fluxCapacitor", name: "flux capacitor" },
-  { id: "powerLaces", name: "power laces" },
-  { id: "timeCircuits", name: "time circuits" },
-  { id: "lowVoltageReactor", name: "low voltage reactor" },
-  { id: "warpEqualizer", name: "warp equalizer" }
+const products = [
+  {
+    id: "fc-1888",
+    name: "flux capacitor",
+    averagerating: 4.5
+  },
+  {
+    id: "fc-2050",
+    name: "power laces",
+    averagerating: 4.7
+  },
+  {
+    id: "fs-1987",
+    name: "time circuits",
+    averagerating: 3.5
+  },
+  {
+    id: "ac-2000",
+    name: "low voltage reactor",
+    averagerating: 3.9
+  },
+  {
+    id: "jj-1969",
+    name: "warp equalizer",
+    averagerating: 5.0
+  }
 ];
 
 document.getElementById("clock").textContent =
@@ -14,10 +34,10 @@ document.getElementById("diary").textContent =
 const cup = document.getElementById("cup");
 
 if (cup) {
-  for (let step = 0; step < basket.length; step++) {
+  for (let step = 0; step < products.length; step++) {
     const ticket = document.createElement("option");
-    ticket.value = basket[step].id;
-    ticket.textContent = basket[step].name;
+    ticket.value = products[step].id;
+    ticket.textContent = products[step].name;
     cup.appendChild(ticket);
   }
 }
