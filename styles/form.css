@@ -1,0 +1,115 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	color: #24202b;
+	background-color: #f5f2f6;
+}
+
+.porch,
+footer {
+	padding: 1rem;
+	color: white;
+	background-color: #12393f;
+	text-align: center;
+}
+
+.porch h1 {
+	margin: 0;
+}
+
+main {
+	width: 90%;
+	max-width: 600px;
+	margin: 2rem auto;
+}
+
+form,
+.postcard {
+	padding: 1.5rem;
+	background-color: white;
+	border: 1px solid #c9bdcc;
+	border-radius: 8px;
+}
+
+.clu {
+	display: block;
+	margin-bottom: 0.75rem;
+	font-weight: bold;
+}
+
+.pencil {
+	display: block;
+	width: 100%;
+	margin-bottom: 0.75rem;
+	padding: 0.6rem;
+	border: 1px solid #8a7a8d;
+	border-radius: 4px;
+	font: inherit;
+}
+
+fieldset {
+	margin: 1rem 0;
+	padding: 0.75rem;
+	border: 1px solid #c9bdcc;
+	border-radius: 4px;
+}
+
+.garden {
+	display: flex;
+	justify-content: space-between;
+	gap: 0.3rem;
+	text-align: center;
+}
+
+.flo label {
+	display: block;
+	color: #8a7a8d;
+	cursor: pointer;
+}
+
+.flo label.sunny {
+	color: #6a3d08;
+}
+
+.flo .spo {
+	display: block;
+	font-size: 1.2rem;
+}
+
+.wap,
+.feather {
+	font-size: 0.85rem;
+	font-weight: normal;
+}
+
+.basket {
+	margin: 0.5rem 0;
+}
+
+.button,
+.postcard a {
+	display: inline-block;
+	margin-top: 0.75rem;
+	padding: 0.7rem 1rem;
+	color: white;
+	background-color: #3b123f;
+	border: 0;
+	border-radius: 4px;
+	font: inherit;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.button:hover,
+.postcard a:hover {
+	background-color: #57245c;
+}
+
+footer p {
+	margin: 0.3rem;
+}
+

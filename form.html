@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your experience with a product and we would love to hear from you again and again and always!">
+    <meta name="author" content="Richmond Amankwah">
+    <title>Product Review</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+<body>
+    <header class="porch">
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form action="review.html" method="get">
+            <label class="clu" for="cup">Product Name</label>
+            <select class="pencil" id="cup" name="product" required>
+                <option value="" disabled selected>Select a Product ...</option>
+            </select>
+
+            <fieldset>
+                <legend>Overall Rating</legend>
+                <div class="garden">
+                    <div class="flo">
+                        <input type="radio" id="apple" name="rating" value="1" required>
+                        <label for="apple"><span class="spo"></span><span class="wap">1 star</span></label>
+                    </div>
+                    <div class="flo">
+                        <input type="radio" id="berry" name="rating" value="2" required>
+                        <label for="berry"><span class="spo"></span><span class="wap">2 stars</span></label>
+                    </div>
+                    <div class="flo">
+                        <input type="radio" id="cherry" name="rating" value="3" required>
+                        <label for="cherry"><span class="spo"></span><span class="wap">3 stars</span></label>
+                    </div>
+                    <div class="flo">
+                        <input type="radio" id="grape" name="rating" value="4" required>
+                        <label for="grape"><span class="spo"></span><span class="wap">4 stars</span></label>
+                    </div>
+                    <div class="flo">
+                        <input type="radio" id="peach" name="rating" value="5" required>
+                        <label for="peach"><span class="spo"></span><span class="wap">5 stars</span></label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <label class="clu" for="calendar">Date of Installation</label>
+            <input class="pencil" type="date" id="calendar" name="installationDate" required>
+
+            <fieldset>
+                <legend>Useful Features <span class="feather">(Check all that apply)</span></legend>
+                <div class="basket">
+                    <input type="checkbox" id="rock" name="features" value="Durability">
+                    <label for="rock">Durability</label>
+                </div>
+                <div class="basket">
+                    <input type="checkbox" id="breeze" name="features" value="Ease of Use">
+                    <label for="breeze">Ease of Use</label>
+                </div>
+                <div class="basket">
+                    <input type="checkbox" id="rocket" name="features" value="Performance">
+                    <label for="rocket">Performance</label>
+                </div>
+                <div class="basket">
+                    <input type="checkbox" id="paint" name="features" value="Design">
+                    <label for="paint">Design</label>
+                </div>
+            </fieldset>
+
+            <label class="clu" for="story">Written Review <span class="feather">(Optional)</span></label>
+            <textarea class="pencil" id="story" name="writtenReview" rows="5"></textarea>
+
+            <label class="clu" for="neighbor">Your Name <span class="feather">(Optional)</span></label>
+            <input class="pencil" type="text" id="neighbor" name="userName" autocomplete="name">
+
+            <input class="button" type="submit" value="Post Review">
+        </form>
+    </main>
+
+    <footer>
+        <p><span id="clock">© Richmond Amankwah-Ghana</span></p>
+        <p id="diary">Last modified:</p>
+    </footer>
+</body>
+</html>
