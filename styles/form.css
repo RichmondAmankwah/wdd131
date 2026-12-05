@@ -113,3 +113,28 @@ footer p {
 	margin: 0.3rem;
 }
 
+@media (max-width: 480px) {
+	main {
+		width: 96%;
+		margin: 1rem auto;
+	}
+
+	form,
+	.postcard {
+		padding: 1rem;
+	}
+
+	.garden {
+		gap: 0.1rem;
+	}
+
+	.flo .spo {
+		font-size: 0.8rem;
+	}
+
+	.wap,
+	.feather {
+		font-size: 0.7rem;
+	}
+}
+
