@@ -1,0 +1,34 @@
+@media (max-width: 640px) {
+    .mag {
+        grid-template-columns: 1fr;
+        padding: 0.75rem 0;
+    }
+
+    .drt {
+        text-align: center;
+    }
+
+    .bor {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.5rem 1rem;
+    }
+
+    main {
+        padding-top: 1.25rem;
+    }
+
+    .werd {
+        grid-template-columns: 1fr;
+    }
+
+    .werd map,
+    .werd form {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .werd iframe {
+        height: 220px;
+    }
+}

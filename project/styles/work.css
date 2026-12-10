@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light;
+    --blue: #2563eb;
+    --blue-dark: #1e3a8a;
+    --blue-pale: #eaf1ff;
+    --ink: #202a24;
+    --muted: #59665d;
+    --paper: #f7f8f5;
+    --white: #fff;
+    --line: #d7dfd8;
+    --accent: #d8a84e;
+    --hero-text: #e6eeff;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Jost", sans-serif;
+    line-height: 1.65;
+}
+
+header,
+footer {
+    flex-shrink: 0;
+}
+
+.sah {
+    background: var(--blue-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+.sah h1 {
+    margin: 0;
+}
+
+.mag,
+main {
+    width: min(100% - 2rem, 1020px);
+    margin-inline: auto;
+}
+
+.mag {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+}
+
+.bor {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.25rem;
+}
+
+.bor a {
+    color: var(--blue-dark);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bor a:hover,
+.bor a:focus-visible {
+    color: var(--blue);
+    text-decoration: underline;
+}
+
+main {
+    flex: 1;
+    min-height: 20rem;
+    padding: 2rem 0 4rem;
+}
+
+main h1 {
+    color: var(--blue-dark);
+    margin-bottom: 0.5rem;
+}
+
+.intro {
+    max-width: 680px;
+    color: var(--muted);
+}
+
+.servforms {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.servform {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: var(--white);
+    padding: 1.25rem;
+}
+
+.servform h2 {
+    color: var(--blue-dark);
+    font-size: 1.25rem;
+    min-height: 3rem;
+    margin-bottom: 0.35rem;
+}
+
+.servform p {
+    color: var(--muted);
+    min-height: 2.5rem;
+}
+
+.servform form {
+    display: grid;
+    flex: 1;
+    gap: 0.65rem;
+    grid-template-rows: auto 8rem auto 2.75rem 2.75rem minmax(1.5rem, auto);
+}
+
+.servform label {
+    margin-top: 0.35rem;
+    font-weight: 600;
+}
+
+.servform textarea,
+.servform input {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: var(--white);
+    color: var(--ink);
+    font: inherit;
+    padding: 0.7rem;
+}
+
+.servform textarea:focus,
+.servform input:focus {
+    border-color: var(--blue);
+    outline: 3px solid var(--blue-pale);
+}
+
+.servform button {
+    border: 0;
+    border-radius: 0.5rem;
+    background: var(--blue);
+    color: var(--white);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    padding: 0.75rem 1rem;
+}
+
+.servform button:hover,
+.servform button:focus-visible {
+    background: var(--blue-dark);
+}
+
+.servform .formstatus {
+    min-height: 1.5rem;
+    margin: 0;
+    color: var(--blue-dark);
+    font-weight: 600;
+}
+
+footer {
+    background: var(--blue-dark);
+    color: var(--hero-text);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer p {
+    margin: 0;
+}

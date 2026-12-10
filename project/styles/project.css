@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light;
+    --blue: #2563eb;
+    --blue-dark: #1e3a8a;
+    --blue-pale: #eaf1ff;
+    --ink: #202a24;
+    --muted: #59665d;
+    --paper: #f7f8f5;
+    --white: #fff;
+    --line: #d7dfd8;
+    --accent: #d8a84e;
+    --hero-text: #e6eeff;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Jost", sans-serif;
+    line-height: 1.65;
+}
+
+.sah {
+    background: var(--blue-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+.sah h1 {
+    margin: 0;
+}
+
+.mag,
+main {
+    width: min(100% - 2rem, 1020px);
+    margin-inline: auto;
+}
+
+.mag {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+}
+
+.bor {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.25rem;
+}
+
+.bor a {
+    color: var(--blue-dark);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bor a:hover,
+.bor a:focus-visible {
+    color: var(--blue);
+    text-decoration: underline;
+}
+
+main {
+    padding: 2rem 0 4rem;
+}
+
+.nag {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 1.25rem;
+    border-radius: 1rem;
+    background: var(--blue-dark);
+    color: var(--hero-text);
+}
+
+.nag p {
+    margin: 0;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 700;
+}
+
+.nag svg {
+    justify-self: end;
+    width: 110px;
+    background: var(--blue);
+    border-radius: 1rem;
+}
+
+.nag .doodle { fill: var(--white); }
+.nag .ember { fill: var(--accent); }
+
+.intro {
+    margin-top: 1rem;
+    padding: 1.25rem;
+    border-left: 4px solid var(--accent);
+    background: var(--blue-pale);
+}
+
+.intro p,
+.service p,
+.service ul {
+    color: var(--muted);
+}
+
+.service {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.serv1,
+.serv2,
+.serv3 {
+    padding: 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: var(--white);
+}
+
+.service h2 {
+    color: var(--blue-dark);
+}
+
+.nad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.naf {
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: var(--white);
+    text-align: center;
+}
+
+.naf nav a {
+    display: block;
+    padding: 1.5rem;
+    color: var(--blue-dark);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.naf:hover,
+.naf:focus-within {
+    background: var(--blue-pale);
+}
+
+footer {
+    background: var(--blue-dark);
+    color: var(--hero-text);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer p {
+    margin: 0;
+}

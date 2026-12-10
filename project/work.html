@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Richmond Amankwah">
+    <meta name="description" content="place your order what you want and estimated budget planned">
+    <title>Digi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/work.css">
+    <link rel="stylesheet" href="styles/workmobile.css">
+    <script src="scripts/work.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="sah">
+            <h1> DigI </h1>
+        </div>
+
+        <div class="mag">
+            <div class="drt">
+                <p>Digi</p>
+            </div>
+            <nav class="bor">
+                <a href="project.html">Services</a>
+                <a href="work.html">Work</a>
+                <a href="about.html"> About</a>
+                <a href ="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h1>Request a Service</h1>
+        <p class="intro">Choose the service you need, describe your request, and enter your Budget.</p>
+
+        <div class="servforms">
+            <section class="servform">
+                <h2>Service 1: Software Development</h2>
+                <p>Application development or website development.</p>
+                <form data-service="Software Development">
+                    <label for="softwarerequest">Please describe the application or website you need:</label>
+                    <textarea id="softwarerequest" name="request" rows="4" required placeholder="Describe the application or website you need"></textarea>
+
+                    <label for="softwarebudget">Amount(Budget) (GHS)</label>
+                    <input type="number" id="softwarebudget" name="budget" min="1" step="1" required placeholder="0">
+
+                    <button type="submit">Send Software Request</button>
+                    <p class="formstatus" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section class="servform">
+                <h2>Service 2: Data</h2>
+                <p>Data analysis or data visualisation.</p>
+                <form data-service="Data">
+                    <label for="datarequest">Please describe the data service you need:</label>
+                    <textarea id="datarequest" name="request" rows="4" required placeholder="Describe the data service you need"></textarea>
+
+                    <label for="databudget">Amount(Budget) (GHS)</label>
+                    <input type="number" id="databudget" name="budget" min="1" step="1" required placeholder="0">
+
+                    <button type="submit">Send Data Request</button>
+                    <p class="formstatus" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section class="servform">
+                <h2>Service 3: Digital Suite</h2>
+                <p>Excel, Word, or PowerPoint support.</p>
+                <form data-service="Digital Suite">
+                    <label for="suiterequest">Please describe the work you need:</label>
+                    <textarea id="suiterequest" name="request" rows="4" required placeholder="Describe the Excel, Word, or PowerPoint work you need"></textarea>
+
+                    <label for="suitebudget">Amount(Budget) (GHS)</label>
+                    <input type="number" id="suitebudget" name="budget" min="1" step="1" required placeholder="0">
+
+                    <button type="submit">Send Suite Request</button>
+                    <p class="formstatus" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+    
+    <footer>
+        <p>Digi.org ©<span id="footyear"></span></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+@media (max-width: 640px) {
+    .mag {
+        grid-template-columns: 1fr;
+        padding: 0.75rem 0;
+    }
+
+    .drt {
+        text-align: center;
+    }
+
+    .bor {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.5rem 1rem;
+    }
+
+    .servforms {
+        grid-template-columns: 1fr;
+    }
+
+    .servform form {
+        grid-template-rows: auto 8rem auto 2.75rem 2.75rem minmax(1.5rem, auto);
+    }
+}
