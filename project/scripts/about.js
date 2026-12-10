@@ -7,8 +7,8 @@ if (footerYear) {
 const aboutImages = [
     {
         src: "images/author.jpg",
-        alt: "A team collaborating around a computer",
-        caption: "Collaboration on digital solutions"
+        alt: "Software Engineer",
+        caption: "Richmond Amankwah"
     },
     {
         src: "https://www.deseret.com/resizer/v2/C5PJZPT7PZGNVLRZU6NZXDMHRU.jpg?auth=46bba91c759728e7bc07577261927cddc92ea1ccf179535fc93256e98b4c038e&focal=1331%2C1018&width=1600&height=1200",
